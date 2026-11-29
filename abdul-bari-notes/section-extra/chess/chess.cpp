@@ -561,7 +561,7 @@ std::ostream& operator<<(std::ostream& os, Move& m) {  // method to print Moves
 // Board methods
 ChessBoard::ChessBoard() {  // constructor for ChessBoard - used when creating a brand new board (game first starts)
     // fill board + whitePieces + blackPieces
-    initializeBoard();
+    initializeBoard();  // call the initialize board method
 
     // save white king
     whiteKing = board[7][4];  // e1
