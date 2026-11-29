@@ -564,7 +564,7 @@ ChessBoard::ChessBoard() {  // constructor for ChessBoard - used when creating a
     initializeBoard();  // call the initialize board method
 
     // save white king
-    whiteKing = board[7][4];  // e1
+    whiteKing = board[7][4];  // e1 - save location of white king for chess board's pointer
 
     // save black king
     blackKing = board[0][4];  // e8
