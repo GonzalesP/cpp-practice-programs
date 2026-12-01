@@ -570,7 +570,7 @@ ChessBoard::ChessBoard() {  // constructor for ChessBoard - used when creating a
     blackKing = board[0][4];  // e8 - save location of black king for chess board's pointer
 
     // get white legal moves
-    updateWhiteLegalMoves();
+    updateWhiteLegalMoves();  // update the list of white's legal moves
 
     // get black legal moves
     updateBlackLegalMoves();
