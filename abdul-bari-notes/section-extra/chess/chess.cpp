@@ -573,7 +573,7 @@ ChessBoard::ChessBoard() {  // constructor for ChessBoard - used when creating a
     updateWhiteLegalMoves();  // update the list of white's legal moves
 
     // get black legal moves
-    updateBlackLegalMoves();
+    updateBlackLegalMoves();  // update the list of black's legal moves
 }
 ChessBoard::ChessBoard(ChessBoard& chessBoard) {
     isCopyBoard = true;
