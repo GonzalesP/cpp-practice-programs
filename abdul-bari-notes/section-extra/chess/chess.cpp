@@ -576,7 +576,7 @@ ChessBoard::ChessBoard() {  // constructor for ChessBoard - used when creating a
     updateBlackLegalMoves();  // update the list of black's legal moves
 }
 ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessBoard - used to calculate future board states
-    isCopyBoard = true;
+    isCopyBoard = true;  // when a chess board is created using the copy constructor, set its "isCopyBoard" to true to flag it as a copy
 
     // make board DEEP copy of b
     board = std::vector<std::vector<PiecePtr>> (8, std::vector<PiecePtr> (8, nullptr));
