@@ -580,6 +580,8 @@ ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessB
 
     // make board DEEP copy of b
     board = std::vector<std::vector<PiecePtr>> (8, std::vector<PiecePtr> (8, nullptr));
+    // a copy board needs its own pointers. using the same pointers as the original will point to the original's pieces
+    // the copy board needs to refer to its own pieces (separate)
 
     // copy all of chessBoard's pieces (on this->board and this->whitePieces+blackPieces)
     for (PiecePtr piece : chessBoard.whitePieces) {  // white pieces
