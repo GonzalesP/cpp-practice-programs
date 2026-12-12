@@ -592,7 +592,7 @@ ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessB
     }
     for (PiecePtr piece : chessBoard.blackPieces) {  // for all black pieces
         createPiece(piece->type, piece->color, piece->position);  // create a new piece for the copy board with the same info as 'piece' (from og board)
-        blackPieces.push_back(board[piece->position.first][piece->position.second]);
+        blackPieces.push_back(board[piece->position.first][piece->position.second]);  // add the new (copy) piece to the copy board's list of black pieces
         if (piece->type == king)  // black king
             blackKing = board[piece->position.first][piece->position.second];
     }  // TODO: find a better way to write this...
