@@ -595,7 +595,7 @@ ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessB
         blackPieces.push_back(board[piece->position.first][piece->position.second]);  // add the new (copy) piece to the copy board's list of black pieces
         if (piece->type == king)  // black king
             blackKing = board[piece->position.first][piece->position.second];  // if the copied piece is the black king, save its pointer to (copy board's) blackKing
-    }  // TODO: find a better way to write this...
+    }
 
     // get white legal moves - BASED ON DEEP COPY!
     whiteLegalMoves = chessBoard.whiteLegalMoves;
