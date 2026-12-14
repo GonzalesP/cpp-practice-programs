@@ -598,7 +598,7 @@ ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessB
     }
 
     // get white legal moves - BASED ON DEEP COPY!
-    whiteLegalMoves = chessBoard.whiteLegalMoves;
+    whiteLegalMoves = chessBoard.whiteLegalMoves;  // copy the list of white's legal moves (don't need pointers - just use = operator)
 
     // get black legal moves - BASED ON DEEP COPY!
     blackLegalMoves = chessBoard.blackLegalMoves;
