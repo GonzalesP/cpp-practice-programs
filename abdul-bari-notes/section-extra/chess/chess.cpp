@@ -574,7 +574,7 @@ ChessBoard::ChessBoard() {  // constructor for ChessBoard - used when creating a
 
     // get black legal moves
     updateBlackLegalMoves();  // update the list of black's legal moves
-}
+}  // end of ChessBoard default constructor
 ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessBoard - used to calculate future board states
     isCopyBoard = true;  // when a chess board is created using the copy constructor, set its "isCopyBoard" to true to flag it as a copy
 
