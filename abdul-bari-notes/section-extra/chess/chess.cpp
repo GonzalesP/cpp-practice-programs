@@ -602,7 +602,7 @@ ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessB
 
     // get black legal moves - BASED ON DEEP COPY!
     blackLegalMoves = chessBoard.blackLegalMoves;  // copy the list of black's legal moves
-}
+}  // end of ChessBoard copy constructor
 
 void ChessBoard::initializeBoard() {
     board = std::vector<std::vector<PiecePtr>> (8, std::vector<PiecePtr> (8, nullptr));
