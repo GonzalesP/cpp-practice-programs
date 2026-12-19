@@ -604,7 +604,7 @@ ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessB
     blackLegalMoves = chessBoard.blackLegalMoves;  // copy the list of black's legal moves
 }  // end of ChessBoard copy constructor
 
-void ChessBoard::initializeBoard() {
+void ChessBoard::initializeBoard() {  // sets up the board at the very beginning of the game (places pieces, etc.)
     board = std::vector<std::vector<PiecePtr>> (8, std::vector<PiecePtr> (8, nullptr));
 
     // a8 - h8
