@@ -605,7 +605,7 @@ ChessBoard::ChessBoard(ChessBoard& chessBoard) {  // copy constructor for ChessB
 }  // end of ChessBoard copy constructor
 
 void ChessBoard::initializeBoard() {  // sets up the board at the very beginning of the game (places pieces, etc.)
-    board = std::vector<std::vector<PiecePtr>> (8, std::vector<PiecePtr> (8, nullptr));
+    board = std::vector<std::vector<PiecePtr>> (8, std::vector<PiecePtr> (8, nullptr));  // create an 8x8 array of piece pointers
 
     // a8 - h8
     createPiece(rook, black, {0, 0});
