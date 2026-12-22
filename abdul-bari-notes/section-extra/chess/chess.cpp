@@ -609,7 +609,7 @@ void ChessBoard::initializeBoard() {  // sets up the board at the very beginning
 
     // a8 - h8
     createPiece(rook, black, {0, 0});  // black's queenside rook
-    createPiece(knight, black, {0, 1});
+    createPiece(knight, black, {0, 1});  // black's queenside knight
     createPiece(bishop, black, {0, 2});
     createPiece(queen, black, {0, 3});
     createPiece(king, black, {0, 4});
