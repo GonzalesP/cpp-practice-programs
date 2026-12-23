@@ -608,9 +608,9 @@ void ChessBoard::initializeBoard() {  // sets up the board at the very beginning
     board = std::vector<std::vector<PiecePtr>> (8, std::vector<PiecePtr> (8, nullptr));  // create an 8x8 array of piece pointers
 
     // a8 - h8
-    createPiece(rook, black, {0, 0});  // black's queenside rook
-    createPiece(knight, black, {0, 1});  // black's queenside knight
-    createPiece(bishop, black, {0, 2});
+    createPiece(rook, black, {0, 0});  // black's queenside rook (a8)
+    createPiece(knight, black, {0, 1});  // black's queenside knight (b8)
+    createPiece(bishop, black, {0, 2});  // black's queenside bishop (c8)
     createPiece(queen, black, {0, 3});
     createPiece(king, black, {0, 4});
     createPiece(bishop, black, {0, 5});
