@@ -623,7 +623,7 @@ void ChessBoard::initializeBoard() {  // sets up the board at the very beginning
     createPiece(pawn, black, {1, 2});  // black's c pawn (c7)
     createPiece(pawn, black, {1, 3});  // black's d pawn (d7)
     createPiece(pawn, black, {1, 4});  // black's e pawn (e7)
-    createPiece(pawn, black, {1, 5});
+    createPiece(pawn, black, {1, 5});  // black's f pawn (f7)
     createPiece(pawn, black, {1, 6});
     createPiece(pawn, black, {1, 7});
 
